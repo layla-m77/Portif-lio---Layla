@@ -1,89 +1,133 @@
-.tudo{
+body {
+    margin: 0;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.tudo {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    display: flex;
+    padding: 20px;
+    gap: 15px;
 }
 
 .container {
-    background-color: #483850;
+    min-height: 520px;
     width: 560px;
+    max-width: 100%;
+    padding: 30px 20px;
+    border: 1px solid wheat;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    display: flex;
-    padding: 20px;
-    border-radius: 20px;
-    flex-direction: column;
-    border: 1px solid wheat;
-    margin:0 auto;
+    gap: 30px;
 }
 
 .perfil {
-    width: 560px;
+    width: 100%;
     display: flex;
-    align-items: center;
     flex-direction: column;
     align-items: center;
-    padding: 20px;
-    gap: 12px;  
-    margin-bottom: 10px;
-    
+    text-align: center;
 }
 
-.perfil img{
+.perfil img {
     height: 120px;
     width: 120px;
     border-radius: 50%;
     display: block;
-    border: 2px solid wheat;
+    border: solid 4px rgba(187, 85, 165, 0.336);
 }
-.perfil h3{
-    margin:  0 auto;
+
+.perfil h3 {
+    margin: 20px 0;
     text-align: center;
     color: wheat;
-    font-size: 22px;
+    font-size: 28px;
 }
-.perfil Span {
-    text-align: center;
-    width: 100%;
+
+.perfil span {
     display: block;
+    width: 100%;
+    text-align: center;
     font-size: 16px;
     color: wheat;
 }
 
-.oi{
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
+.botoes {
+    width: 100%;
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
 }
-button {
+
+.botao {
     height: 45px;
-    width: 500px;
+    width: 100%;
     padding: 2px;
-    text-align: center;
+    display: flex;
     justify-content: center;
+    align-items: center;
+    text-align: center;
     border-radius: 10px;
     color: wheat;
     background-color: transparent;
-    margin-bottom: 2px;
+    border: 1px solid wheat;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
-    border:1px solid wheat;
+    text-decoration: none;
 }
-.icones{
+
+.botao:hover {
+    background-color: rgba(187, 85, 165, 0.336);
+}
+
+.icones {
+    display: flex;
     justify-content: center;
     align-items: center;
-    display: flex;
+    gap: 15px;
 }
-.img1 {
-    width: 10px;
-    height: 10px;
+.img1{
+     width: 40px;
+    height: 40px;
+    border-radius: 40px;
 }
 
 .img2 {
-    width: 10px;
-    height: 10px;
-    align-items: center;
-    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 40px;
+}
 
+
+.conteudo {
+    width: 100%;
+    text-align: center;
+    color: wheat;
+}
+ 
+.conteudo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.conteudo h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.conteudo p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.voltar {
+    margin-top: 20px;
 }
