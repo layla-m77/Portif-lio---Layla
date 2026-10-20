@@ -5,19 +5,85 @@
 }
 
 .container {
-    background-color: #ddcae6;
-    height: 588px;
+    background-color: #483850;
     width: 560px;
     align-items: center;
     justify-content: center;
     display: flex;
     padding: 20px;
+    border-radius: 20px;
+    flex-direction: column;
+    border: 1px solid wheat;
+    margin:0 auto;
 }
 
 .perfil {
-    background-color: antiquewhite;
-    height: 500px;
-    width: 300px;
+    width: 560px;
+    display: flex;
     align-items: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 12px;  
+    margin-bottom: 10px;
+    
 }
 
+.perfil img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    display: block;
+    border: 2px solid wheat;
+}
+.perfil h3{
+    margin:  0 auto;
+    text-align: center;
+    color: wheat;
+    font-size: 22px;
+}
+.perfil Span {
+    text-align: center;
+    width: 100%;
+    display: block;
+    font-size: 16px;
+    color: wheat;
+}
+
+.oi{
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    display: flex;
+}
+button {
+    height: 45px;
+    width: 500px;
+    padding: 2px;
+    text-align: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: wheat;
+    background-color: transparent;
+    margin-bottom: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    border:1px solid wheat;
+}
+.icones{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.img1 {
+    width: 10px;
+    height: 10px;
+}
+
+.img2 {
+    width: 10px;
+    height: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
