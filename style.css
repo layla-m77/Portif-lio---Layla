@@ -26,12 +26,7 @@ a {
 }
 
 .topo {
-  position: sticky;
-  top: 0;
-  background: rgba(13, 13, 15, 0.85);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--borda);
-  z-index: 10;
+  display:none;
 }
 
 .nav {
