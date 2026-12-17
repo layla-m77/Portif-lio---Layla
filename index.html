@@ -1,49 +1,126 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="stylesheet" href="style.css">
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layla Mycaela — Portfólio</title>
+  <meta name="description" content="Portfólio de Layla Mycaela Sousa Diniz — desenvolvimento web, projetos e certificados.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="tudo">
 
-        <div class="container">
+  <header class="topo">
+    <nav class="nav">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#certificados">Certificados</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
 
-            <div class="perfil">
-                <img src="./assets/image/Me core.jpe" alt="Foto de perfil">
+  <main>
 
-                <h3>Layla Mycaela Sousa Diniz</h3>
-
-                <span>Desenvolvedora Front-end no programa Trilhas</span>
-            </div>
-
-            <div class="botoes">
-                <a class="botao" href="sobre.html">Sobre mim</a>
-
-                <a class="botao" href="projetos.html">
-                    Meus projetos
-                </a>
-
-                <a class="botao" href="certificados.html">
-                    Acesse meus certificados
-                </a>
-            </div>
-
+    <section class="hero" id="sobre">
+      <div class="hero-texto">
+        <p class="tag">Portfólio</p>
+        <h1>Layla Mycaela<br><span>Sousa Diniz</span></h1>
+        <p class="sub">
+          Estudante do IFMA — campus Rosário. Desenvolvimento web,
+          design de interface e projetos autorais.
+        </p>
+        <div class="botoes">
+          <a class="btn btn-principal" href="#projetos">Ver projetos</a>
+          <a class="btn btn-secundario" href="https://github.com/Layla-m7" target="_blank" rel="noopener">GitHub</a>
         </div>
-
-        <div class="icones">
-            <a href="https://github.com/" target="_blank">
-                <img class="img1" src="./assets/image/github-white-icon.webp">
-            </a>
-
-            <a href="https://www.linkedin.com/" target="_blank">
-                <img class="img2" src="./assets/image/linkedin-logo-outline-white-icon-app-transparent-background-premium-social-media-design-for-digital-download-free-png.webp">
-            </a>
-        </div>
-
+      </div>
+      <div class="hero-foto">
+        <img src="assets/perfil.jpg" alt="Foto de Layla Mycaela">
+      </div>
     </section>
+
+    <section class="secao" id="projetos">
+      <h2>Projetos</h2>
+      <p class="secao-sub">Trabalhos autorais e do GitHub.</p>
+
+      <div class="grid">
+
+        <article class="card">
+          <img src="assets/projeto-acaiiteria.jpg" alt="Interface do site da açaiteria">
+          <div class="card-corpo">
+            <h3>Açaiteria Sabor</h3>
+            <p>Site de açaiteria com HTML, CSS e JavaScript puro, sem frameworks.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver site</a>
+              <a href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/projeto-munin.jpg" alt="Interface do projeto Munin">
+          <div class="card-corpo">
+            <h3>Munin — Cidades do Maranhão</h3>
+            <p>Site sobre as cidades maranhenses, com identidade visual própria.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>Design</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver site</a>
+              <a href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="assets/projeto-estagio.jpg" alt="Projeto de estágio">
+          <div class="card-corpo">
+            <h3>Projeto de Estágio</h3>
+            <p>Página desenvolvida durante o estágio, com foco em estrutura e semântica.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span>
+            </div>
+            <div class="links">
+              <a href="#" target="_blank" rel="noopener">Ver site</a>
+              <a href="#" target="_blank" rel="noopener">Código</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="secao" id="certificados">
+      <h2>Certificados</h2>
+      <p class="secao-sub">Cursos e formações concluídas.</p>
+
+      <ul class="lista-certificados">
+        <li>
+          <div>
+            <strong>HTML e CSS</strong>
+            <span>Certificado de conclusão</span>
+          </div>
+          <a href="assets/certificado-html.pdf" target="_blank" rel="noopener">Abrir PDF</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="secao contato" id="contato">
+      <h2>Contato</h2>
+      <p class="secao-sub">Vamos conversar.</p>
+      <div class="botoes">
+        <a class="btn btn-principal" href="mailto:seuemail@exemplo.com">E-mail</a>
+        <a class="btn btn-secundario" href="https://github.com/Layla-m7" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Layla Mycaela Sousa Diniz</p>
+  </footer>
+
 </body>
 </html>
