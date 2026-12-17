@@ -60,10 +60,10 @@ main {
 
 .hero {
   display: grid;
-  grid-template-columns: 1fr 3fr;
-  gap: 56px;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 48px;
   align-items: center;
-  padding: 110px 0 120px;
+  padding: 90px 0 100px;
 }
 
 .tag {
@@ -129,7 +129,7 @@ main {
 }
 .hero-foto img {
   width: 100%;
-  max-width: 560px;
+  height:auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 18px;
